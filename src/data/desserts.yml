@@ -1,13 +1,4 @@
 desserts:
-  - dessert_name: Chef's Sticky Toffee Pudding
-    dessert_description: With toffee sauce an vanilla ice cream (V)
-    dessert_price: 8.95
-  - dessert_name: Baked Pear and Cinnamon Crumble
-    dessert_description: With custard (V)
-    dessert_price: 8.95
-  - dessert_name: Chef's Meringue with Cream & Raspberry Coulis
-    dessert_description: (V)
-    dessert_price: 8.95
-  - dessert_name: White Chocolate & Pistachio Tart
-    dessert_description: (Vegan)
+  - dessert_name: FESTIVE MENU AVAILABLE THROUGHOUT DECEMBER
+    dessert_description: PLEASE SEE HOME PAGE FOR MENU & OFFERS
     dessert_price: 8.95

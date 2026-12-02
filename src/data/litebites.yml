@@ -1,16 +1,4 @@
 lite_bites:
-  - lite_bite_name: Crispy Salt & Pepper Calamari
-    lite_bite_description: with curry mayonnaise and salad garnish (GF)
-    lite_bite_price: 8.95
-  - lite_bite_name: Chef's Beetroot Hummus
-    lite_bite_description: With toasted sourdough & olives
-    lite_bite_price: 8.95
-  - lite_bite_name: Roasted Field Mushroom with Blue Cheese, Walnuts & Breadcrumbs
-    lite_bite_description: ""
-    lite_bite_price: 8.95
-  - lite_bite_name: Hot Honey Halloumi Bites
-    lite_bite_description: Coated in panko, with sesame seeds & sweet chilli dip
-    lite_bite_price: 8.95
-  - lite_bite_name: Chicken Satay Skewers with Satay Sauce
-    lite_bite_description: Served with Asian salad
+  - lite_bite_name: FESTIVE MENU AVAILABLE THROUGH OUT DECEMBER
+    lite_bite_description: PLEASE SEE HOME PAGE
     lite_bite_price: 8.95
